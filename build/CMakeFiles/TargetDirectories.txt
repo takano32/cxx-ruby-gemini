@@ -1,3 +1,0 @@
-/home/takano32/GitHub/cxx-ruby-gemini/build/CMakeFiles/cxx-ruby.dir
-/home/takano32/GitHub/cxx-ruby-gemini/build/CMakeFiles/edit_cache.dir
-/home/takano32/GitHub/cxx-ruby-gemini/build/CMakeFiles/rebuild_cache.dir
