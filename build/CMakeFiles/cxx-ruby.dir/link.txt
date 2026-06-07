@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cxx-ruby.dir/link.d "CMakeFiles/cxx-ruby.dir/src/main.cpp.o" -o cxx-ruby
